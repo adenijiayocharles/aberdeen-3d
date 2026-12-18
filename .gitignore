@@ -1,0 +1,18 @@
+# secrets
+.env
+.env.*
+*.pem
+
+# dependencies and local noise
+node_modules
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+.claude/
+
+# intermediate data and downloads; the baked .gz files are what the app serves
+data/*.json
+data/*.bin
+data/*.parquet
+*.zip

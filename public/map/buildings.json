@@ -1,0 +1,1 @@
+{"h2": {"offset": 0, "length": 96716, "dtype": "uint8"}, "kind": {"offset": 96716, "length": 96716, "dtype": "uint8"}, "ringCount": {"offset": 193432, "length": 96716, "dtype": "uint8"}, "ringLen": {"offset": 290148, "length": 96838, "dtype": "uint16"}, "xy": {"offset": 483824, "length": 1048946, "dtype": "float32"}}

@@ -1,0 +1,13 @@
+{
+  "name": "aberdeen-live",
+  "version": "1.0.0",
+  "description": "Live 3D map of Aberdeen: buses, aircraft, weather and the real day/night sky (Three.js, no map API quota)",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --import ./test/register.mjs --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
