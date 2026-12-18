@@ -53,9 +53,7 @@ async function fetchBuses() {
         );
     }
     if (!res.ok)
-        throw new Error(
-            `BODS responded ${res.status}: ${(await res.text()).slice(0, 200)}`,
-        );
+        throw new Error(`BODS responded ${res.status}`);   // not its reply: visitors see this, and it could repeat the key
     const maxAgeMs = (parseInt(process.env.MAX_AGE_MIN, 10) || 15) * 60000;
     const fresh = parseSiri(await res.text()).filter(
         (b) => !b.recorded || Date.now() - Date.parse(b.recorded) < maxAgeMs,
